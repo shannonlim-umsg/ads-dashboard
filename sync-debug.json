@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T12:51:59.057Z",
+  "generatedAt": "2026-12-14T18:44:32.351Z",
   "mode": "resilient_weekly_archive",
   "graphVersion": "v24.0",
   "accountIdPresent": true,
@@ -10,12 +10,16 @@
     "requestedWeeks": 6,
     "normalRefreshWeeks": 6,
     "initialBackfillWeeks": 52,
-    "since": "2026-10-26",
-    "until": "2026-12-06",
+    "since": "2026-11-02",
+    "until": "2026-12-13",
     "targetWeeks": 6,
     "weeksSelectedForThisRun": 6,
     "weeksSkippedAsPreviouslyCompleted": 0,
     "ranges": [
+      {
+        "since": "2026-12-07",
+        "until": "2026-12-13"
+      },
       {
         "since": "2026-11-30",
         "until": "2026-12-06"
@@ -35,10 +39,6 @@
       {
         "since": "2026-11-02",
         "until": "2026-11-08"
-      },
-      {
-        "since": "2026-10-26",
-        "until": "2026-11-01"
       }
     ]
   },
@@ -56,6 +56,13 @@
   },
   "retries": [],
   "weeks": [
+    {
+      "since": "2026-12-07",
+      "until": "2026-12-13",
+      "status": "error",
+      "removedZeroOnlyRows": 0,
+      "rows": 0
+    },
     {
       "since": "2026-11-30",
       "until": "2026-12-06",
@@ -90,13 +97,6 @@
       "status": "error",
       "removedZeroOnlyRows": 0,
       "rows": 0
-    },
-    {
-      "since": "2026-10-26",
-      "until": "2026-11-01",
-      "status": "error",
-      "removedZeroOnlyRows": 0,
-      "rows": 0
     }
   ],
   "meta": {
@@ -106,15 +106,15 @@
         "rows": 0,
         "weeks": [
           {
-            "since": "2026-11-30",
-            "until": "2026-12-06",
+            "since": "2026-12-07",
+            "until": "2026-12-13",
             "status": "error",
             "fieldMode": null,
             "rows": 0,
             "attempts": [
               {
                 "fieldMode": "full",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"A27duEjEX-CqoEVGdFhGgqw\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AwVrNa1JhN1RadWo7p68VRn\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -124,7 +124,7 @@
               },
               {
                 "fieldMode": "core",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AhTYqq0LmGsv_ACXqgBr0m2\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"A-k_ZybYO2BxB2gJlBxP_8n\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -134,7 +134,46 @@
               },
               {
                 "fieldMode": "minimal",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AqeMRlHhWO-SCHg_W-aEVQ2\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AERjgf6W6BJNM0Ma81UKIUv\"\n}",
+                "error": {
+                  "code": 190,
+                  "subcode": 467,
+                  "isTransient": false,
+                  "message": "Error validating access token: The session is invalid because the user logged out."
+                }
+              }
+            ]
+          },
+          {
+            "since": "2026-11-30",
+            "until": "2026-12-06",
+            "status": "error",
+            "fieldMode": null,
+            "rows": 0,
+            "attempts": [
+              {
+                "fieldMode": "full",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"ADSPQLlyNTEr4XfSZHKqVY2\"\n}",
+                "error": {
+                  "code": 190,
+                  "subcode": 467,
+                  "isTransient": false,
+                  "message": "Error validating access token: The session is invalid because the user logged out."
+                }
+              },
+              {
+                "fieldMode": "core",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AIkdRBcf5ploYnGbPTTIpee\"\n}",
+                "error": {
+                  "code": 190,
+                  "subcode": 467,
+                  "isTransient": false,
+                  "message": "Error validating access token: The session is invalid because the user logged out."
+                }
+              },
+              {
+                "fieldMode": "minimal",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AqlqD8sNjt8BvBLBIhSy9a8\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -153,7 +192,7 @@
             "attempts": [
               {
                 "fieldMode": "full",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AJFgGgEReSKflPeL4F04JdU\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AnPp4FeVsVs7MUUc7rtawpL\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -163,7 +202,7 @@
               },
               {
                 "fieldMode": "core",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"Ai6gxoWE-kGpuLAUo7UIwN9\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"Au55XytmGd0kliR0b67wKj5\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -173,7 +212,7 @@
               },
               {
                 "fieldMode": "minimal",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AKXRYPJAuMJq9Wb6hvCeDfj\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"A9_0Ewam4HPVKBBpn4cP_4u\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -192,7 +231,7 @@
             "attempts": [
               {
                 "fieldMode": "full",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"A6gkwW4-3hXGbtDUnlTUBvM\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"Ayb85uhdogCyL0S2plOmofA\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -202,7 +241,7 @@
               },
               {
                 "fieldMode": "core",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AsIKDoYWVEJZK7wL9WBiY_G\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AaK-i-GX2OM4CxVoQSXC_Qt\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -212,7 +251,7 @@
               },
               {
                 "fieldMode": "minimal",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"Ab24uZUkIWPMCM-rCBqamEC\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AePdWroSao-l4N_sD3q7IE4\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -231,7 +270,7 @@
             "attempts": [
               {
                 "fieldMode": "full",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"A3IVlkEnXYHxa7JwU8kr4kG\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AoWvodLHSaidrOX83sUgjiA\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -241,7 +280,7 @@
               },
               {
                 "fieldMode": "core",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AIA49zWJN9z7uJO8GsPXtYk\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AT3vadAtgGkodqXDQ7qKmqy\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -251,7 +290,7 @@
               },
               {
                 "fieldMode": "minimal",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AN1c14Rtg_zeVmm7A6cu9oP\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AzWE_tZRWuQ03Sp7nL4piOc\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -270,7 +309,7 @@
             "attempts": [
               {
                 "fieldMode": "full",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"A1JgbWJRdPviRpxcmmhLfZ7\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"APHOaFw3k-4evIye8zqh-cK\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -280,7 +319,7 @@
               },
               {
                 "fieldMode": "core",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"A11JuH-Wco3PwuqHAYro37I\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AJmRvVJAYSMlCYYLRsO5nDE\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -290,46 +329,7 @@
               },
               {
                 "fieldMode": "minimal",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AFUgFovCFAN1Puodpz90GVY\"\n}",
-                "error": {
-                  "code": 190,
-                  "subcode": 467,
-                  "isTransient": false,
-                  "message": "Error validating access token: The session is invalid because the user logged out."
-                }
-              }
-            ]
-          },
-          {
-            "since": "2026-10-26",
-            "until": "2026-11-01",
-            "status": "error",
-            "fieldMode": null,
-            "rows": 0,
-            "attempts": [
-              {
-                "fieldMode": "full",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"Ax6J5gQz44a1VEe1f20ecLS\"\n}",
-                "error": {
-                  "code": 190,
-                  "subcode": 467,
-                  "isTransient": false,
-                  "message": "Error validating access token: The session is invalid because the user logged out."
-                }
-              },
-              {
-                "fieldMode": "core",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AlUYJ_CtztmlRGTQXNsPCyq\"\n}",
-                "error": {
-                  "code": 190,
-                  "subcode": 467,
-                  "isTransient": false,
-                  "message": "Error validating access token: The session is invalid because the user logged out."
-                }
-              },
-              {
-                "fieldMode": "minimal",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AXNPy4jdS00BfNHlVE6X7HE\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AQGBnWdZ7CAfcdM-YwOTojt\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -347,15 +347,15 @@
         "rows": 0,
         "weeks": [
           {
-            "since": "2026-11-30",
-            "until": "2026-12-06",
+            "since": "2026-12-07",
+            "until": "2026-12-13",
             "status": "error",
             "fieldMode": null,
             "rows": 0,
             "attempts": [
               {
                 "fieldMode": "full",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"A1rlKvxshcl2kXUJtK6E_nx\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"ARhj-oE_8xpwo2E5RKT7Pgc\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -365,7 +365,7 @@
               },
               {
                 "fieldMode": "core",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"Ak8W5qH_ZoeFKH78iYkBhzY\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AZHqV2hlQ7SSMR9veFtNB69\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -375,7 +375,46 @@
               },
               {
                 "fieldMode": "minimal",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AMYl_1J0UhwiQpSV3KM-JhW\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AxsdAL9uMPLONKCWMFnvwVh\"\n}",
+                "error": {
+                  "code": 190,
+                  "subcode": 467,
+                  "isTransient": false,
+                  "message": "Error validating access token: The session is invalid because the user logged out."
+                }
+              }
+            ]
+          },
+          {
+            "since": "2026-11-30",
+            "until": "2026-12-06",
+            "status": "error",
+            "fieldMode": null,
+            "rows": 0,
+            "attempts": [
+              {
+                "fieldMode": "full",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"A-0H1ox_Wi2fb7i6hOfEsIh\"\n}",
+                "error": {
+                  "code": 190,
+                  "subcode": 467,
+                  "isTransient": false,
+                  "message": "Error validating access token: The session is invalid because the user logged out."
+                }
+              },
+              {
+                "fieldMode": "core",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AXzkXjUe74eCo6tu6J9Isvd\"\n}",
+                "error": {
+                  "code": 190,
+                  "subcode": 467,
+                  "isTransient": false,
+                  "message": "Error validating access token: The session is invalid because the user logged out."
+                }
+              },
+              {
+                "fieldMode": "minimal",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"Arj6X4aDqHXZQqT_ubFEhdi\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -394,7 +433,7 @@
             "attempts": [
               {
                 "fieldMode": "full",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"A78PYfmxte89pPy3z1SRwx-\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"ANsYkG2LFbVSCnI8BshXXCO\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -404,7 +443,7 @@
               },
               {
                 "fieldMode": "core",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"Aqqgc_55gAjirgv0IRUlZGu\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AosKFzAduTG1liyhTYnDYjy\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -414,7 +453,7 @@
               },
               {
                 "fieldMode": "minimal",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AK_IOyB8ieqnE9nlVibB9g9\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AJw0rZdl7xTdzpOGGGDhypx\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -433,7 +472,7 @@
             "attempts": [
               {
                 "fieldMode": "full",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"ATg-8WPidf-qAffYdC3mAjw\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"An7Vxo3IHmT_jxNzS7GK-V7\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -443,7 +482,7 @@
               },
               {
                 "fieldMode": "core",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AMbJAfGMzzaVxS4hV35k2pQ\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AJpFf7tkCOLfmY8qTi7TpMz\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -453,7 +492,7 @@
               },
               {
                 "fieldMode": "minimal",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AkWTNrizGvhOXzoQ5Gz3lDY\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AA875Ep05QiCtHaFWZknlFT\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -472,7 +511,7 @@
             "attempts": [
               {
                 "fieldMode": "full",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AKLgCG2rt62OanNJjUQJDDA\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AkRJEOHRl44iaCgr0mofmRF\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -482,7 +521,7 @@
               },
               {
                 "fieldMode": "core",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AKkNBesyQRFC0bXJi9_Q-Rs\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AGZiN86_LODr4aRPC_q7FmP\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -492,7 +531,7 @@
               },
               {
                 "fieldMode": "minimal",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AbhT4ANe0RJFe49q-Vx9hLJ\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"Aiclw4My85gi5W4QGa3UmdO\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -511,7 +550,7 @@
             "attempts": [
               {
                 "fieldMode": "full",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"A_vEKJ2m0fZr6Qqvk5Hcr6M\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AFFT8zUC_5QAGA3nF96ng_w\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -521,7 +560,7 @@
               },
               {
                 "fieldMode": "core",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"ASkySimgPp0cj0gE9ICBUsM\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AJBwwo4RwyPszk7jBUU8zvd\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -531,46 +570,7 @@
               },
               {
                 "fieldMode": "minimal",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AlET_E5P3KCvlSAKrSv3bGn\"\n}",
-                "error": {
-                  "code": 190,
-                  "subcode": 467,
-                  "isTransient": false,
-                  "message": "Error validating access token: The session is invalid because the user logged out."
-                }
-              }
-            ]
-          },
-          {
-            "since": "2026-10-26",
-            "until": "2026-11-01",
-            "status": "error",
-            "fieldMode": null,
-            "rows": 0,
-            "attempts": [
-              {
-                "fieldMode": "full",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"A5NrnnKMKo2XhWAQHyr9pHB\"\n}",
-                "error": {
-                  "code": 190,
-                  "subcode": 467,
-                  "isTransient": false,
-                  "message": "Error validating access token: The session is invalid because the user logged out."
-                }
-              },
-              {
-                "fieldMode": "core",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AxCUBu9DGvv6dxCixAX8LPg\"\n}",
-                "error": {
-                  "code": 190,
-                  "subcode": 467,
-                  "isTransient": false,
-                  "message": "Error validating access token: The session is invalid because the user logged out."
-                }
-              },
-              {
-                "fieldMode": "minimal",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"A6SHG4yYqu9XQYv6z2LMJhE\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"Ai6h_8BAAkUm7281s0qkywH\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -588,15 +588,15 @@
         "rows": 0,
         "weeks": [
           {
-            "since": "2026-11-30",
-            "until": "2026-12-06",
+            "since": "2026-12-07",
+            "until": "2026-12-13",
             "status": "error",
             "fieldMode": null,
             "rows": 0,
             "attempts": [
               {
                 "fieldMode": "full",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AhjoCwYzO5aSKCvq20VJmsq\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"A-YBD7xNO5YFSuinwr5nWzi\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -606,7 +606,7 @@
               },
               {
                 "fieldMode": "core",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"ATzng-elwgjqRYu8ChU3ZuU\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"A7kE7t8WAzrZw972-887rKX\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -616,7 +616,46 @@
               },
               {
                 "fieldMode": "minimal",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"A9GEuCucL8b8QfqxrmCfqhT\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AYc4HV_PKxWgdjRAO8tRzfM\"\n}",
+                "error": {
+                  "code": 190,
+                  "subcode": 467,
+                  "isTransient": false,
+                  "message": "Error validating access token: The session is invalid because the user logged out."
+                }
+              }
+            ]
+          },
+          {
+            "since": "2026-11-30",
+            "until": "2026-12-06",
+            "status": "error",
+            "fieldMode": null,
+            "rows": 0,
+            "attempts": [
+              {
+                "fieldMode": "full",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"ALHF7Om7B6uCMDVjVt_M5XK\"\n}",
+                "error": {
+                  "code": 190,
+                  "subcode": 467,
+                  "isTransient": false,
+                  "message": "Error validating access token: The session is invalid because the user logged out."
+                }
+              },
+              {
+                "fieldMode": "core",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AJczlTUcTkMk15eaiFRyyuO\"\n}",
+                "error": {
+                  "code": 190,
+                  "subcode": 467,
+                  "isTransient": false,
+                  "message": "Error validating access token: The session is invalid because the user logged out."
+                }
+              },
+              {
+                "fieldMode": "minimal",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AW1X-I3AeO-g8_WjMqTUmyc\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -635,7 +674,7 @@
             "attempts": [
               {
                 "fieldMode": "full",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"Ao7qnfQj70RXM7GjFTFKa0I\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AHiNKU3aBME4cUsoy6t1Jfs\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -645,7 +684,7 @@
               },
               {
                 "fieldMode": "core",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"A3Q5wZWN53Rj9cvbjHz4ZOQ\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AxHAUgWNxJWo6xCUemVImLa\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -655,7 +694,7 @@
               },
               {
                 "fieldMode": "minimal",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AJJeVuaIHM7LXRSj4XvgJf1\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AP8LPlgqI0W4paGjMPUX0yE\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -674,7 +713,7 @@
             "attempts": [
               {
                 "fieldMode": "full",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AheNRLmbY_gvxzbC86WJliy\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AvqmNC0OwmN7ion1HBNIutR\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -684,7 +723,7 @@
               },
               {
                 "fieldMode": "core",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"A_u55Ku8Z8YroGSUvogg8DH\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AGdFif87Fzu4Btz5xBT-OH1\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -694,7 +733,7 @@
               },
               {
                 "fieldMode": "minimal",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"Adl7OOAWuIC5jKxNBd4pw6U\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"A_6g0oUtwt96FcB_BHh_wBk\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -713,7 +752,7 @@
             "attempts": [
               {
                 "fieldMode": "full",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"A9IFifV-rk5A-tXK5XJYX93\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AiRM58aPy62VB0oqe3Cu-FY\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -723,7 +762,7 @@
               },
               {
                 "fieldMode": "core",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"ABva_UITI2SPCJw2W46ISOQ\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"A1X8vw_AY3JUxrFVDKrJyIn\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -733,7 +772,7 @@
               },
               {
                 "fieldMode": "minimal",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"Adu17UkKrgYjYTqrcsbaMtv\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AAPM0FIMLwr6q-UIMs2uT-0\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -752,7 +791,7 @@
             "attempts": [
               {
                 "fieldMode": "full",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"APdhRKG268zoKPfH_8gJhyl\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AbWrzH1w0Tc1zp7Iy8pb_oB\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -762,7 +801,7 @@
               },
               {
                 "fieldMode": "core",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AsqM9HjaFn3ir3l8Dd8_F6o\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AxE4WPxcclEk6aq8ZNmV4TN\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
@@ -772,46 +811,7 @@
               },
               {
                 "fieldMode": "minimal",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"A0v1qd7KczwSTeALwx82qkF\"\n}",
-                "error": {
-                  "code": 190,
-                  "subcode": 467,
-                  "isTransient": false,
-                  "message": "Error validating access token: The session is invalid because the user logged out."
-                }
-              }
-            ]
-          },
-          {
-            "since": "2026-10-26",
-            "until": "2026-11-01",
-            "status": "error",
-            "fieldMode": null,
-            "rows": 0,
-            "attempts": [
-              {
-                "fieldMode": "full",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"At9nWIdcsC0mz0Jj-uE8YZM\"\n}",
-                "error": {
-                  "code": 190,
-                  "subcode": 467,
-                  "isTransient": false,
-                  "message": "Error validating access token: The session is invalid because the user logged out."
-                }
-              },
-              {
-                "fieldMode": "core",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"A97KzEQfzZIx9y9pbrNrQBB\"\n}",
-                "error": {
-                  "code": 190,
-                  "subcode": 467,
-                  "isTransient": false,
-                  "message": "Error validating access token: The session is invalid because the user logged out."
-                }
-              },
-              {
-                "fieldMode": "minimal",
-                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"AyAVBPwhIAMBsjgn-_HGGSt\"\n}",
+                "message": "{\n  \"message\": \"Error validating access token: The session is invalid because the user logged out.\",\n  \"type\": \"OAuthException\",\n  \"code\": 190,\n  \"error_subcode\": 467,\n  \"fbtrace_id\": \"ArAhBuQp9g0oNI59elj2FmZ\"\n}",
                 "error": {
                   "code": 190,
                   "subcode": 467,
